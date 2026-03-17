@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        html,
+        body,
+        h1,
+        h2,
+        figure,
+        p {
+            margin: 0;
+            padding: 0;
+        }
+
+        #container {
+            margin: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: row;
+            text-wrap: wrap;
+            gap: 10px;
+        }
+
+        #left {
+            flex: 1;
+        }
+
+        #right {
+            flex: 1;
+        }
+
+        #section-right-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .time {
+            color: gray;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <section id="left" class="item">
+            <figure>
+                <img src="https://picsum.photos/700/400" alt="Imagem chamativa">
+                <figcaption>Imagem chamativa gerada aleatoriamente</figcaption>
+            </figure>
+
+            <h1>Gere uma notícia de engajamento sobre [Tópico]</h1>
+        </section>
+
+        <section id="right" class="item">
+            <div id="section-right-title">
+                <h1>Últimas notícias</h1>
+                <span>Ver mais</span>
+            </div>
+            <hr>
+            <article>
+                <h2>Professor passa a ser alvo de críticas após negar abono de falta</h2>
+                <p class="time"><time datetime="12-03-2026 16:34">agora</time></p>
+            </article>
+            <article>
+                <h2>Estudante é flagrado sobrevoando UERJ durante tempestade e tenta conseguir abono de falta</h2>
+                <p class="time"><time datetime="12-03-2026 14:27">2 horas atrás</time></p>
+            </article>
+            <article>
+                <h2>Tempestade deixa centenas de estudantes sem acesso ao campus</h2>
+                <p class="time"><time datetime="12-03-2026 11:45">5 horas atrás</time></p>
+            </article>
+            <article>
+                <h2>Forte tempestade atinge campus da UERJ</h2>
+                <p class="time"><time datetime="12-03-2026 10:20">6 horas atrás</time></p>
+            </article>
+            <article>
+                <h2>Previsão de ventos fortes no Centro do Rio</h2>
+                <p class="time"><time datetime="12-03-2026 09:00">7 horas atrás</time></p>
+            </article>
+        </section>
+    </div>
+
+</body>
+
+</html>

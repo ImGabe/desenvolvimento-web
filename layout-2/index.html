@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notícias - Geradas por IA</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+            gap: 20px;
+            padding: 0 20px;
+            margin: 0 auto;
+        }
+
+        .side-bar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .main-content {
+            flex: 2.5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .main-content video {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .main-content p {
+            padding: 10px;
+            font-size: 18px;
+            text-align: center;
+            max-width: 600px;
+        }
+
+        .card-article {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .card-article h2 {
+            font-size: 14px;
+            line-height: 1.4;
+            flex: 1;
+        }
+
+        .card-article img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .card-article p {
+            font-size: 12px;
+            margin: 8px 0 0 0;
+        }
+
+        .date {
+            font-size: 11px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Notícias</h1>
+    </header>
+    <div class="container">
+
+        <section class="side-bar">
+            <article class="card-article">
+                <div>
+                    <h2>ChatGPT e Claude jogam partida de xadrez e não realizam NENHUM movimento válido</h2>
+                    <time class="date" datetime="2026-03-16">16 de Março de 2026</time>
+                </div>
+            </article>
+
+            <article class="card-article">
+                <h2>IA gera música e vira TREND no Tiktok</h2>
+            </article>
+
+            <article class="card-article">
+                <h2>Vídeo fofinho de IA VIRALIZA no Instagram</h2>
+            </article>
+
+            <article class="card-article">
+                <h2>Idosos circulam FAKE NEWS gerada por IA no Whatsapp</h2>
+            </article>
+
+            <article class="card-article">
+                <h2>Teorida da internet morta é comprovada, basta acessar o Facebook</h2>
+            </article>
+        </section>
+
+        <main class="main-content">
+            <video controls width="600">
+                <source src="sample.webm" type="video/webm" />
+                Download the
+                <a href="sample.webm">WEBM</a>
+            </video>
+            <p>Assista esse anúncio gratuitamente</p>
+        </main>
+
+        <section class="side-bar">
+            <article class="card-article">
+                <h2>Gere um título chamativo</h2>
+                <img src="https://picsum.photos/100/100?random=1" alt="Imagem chamativa 1">
+            </article>
+
+            <article class="card-article">
+                <h2>Clique aqui para ler sobre [Tópico]</h2>
+                <img src="https://picsum.photos/100/100?random=2" alt="Imagem chamativa 2">
+            </article>
+
+            <article class="card-article">
+                <h2>Artigo de engajamento gerado por IA</h2>
+                <img src="https://picsum.photos/100/100?random=3" alt="Imagem chamativa 3">
+            </article>
+        </section>
+    </div>
+</body>
+
+</html>
